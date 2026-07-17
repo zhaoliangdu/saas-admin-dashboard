@@ -42,7 +42,7 @@ Output goes to `dist/`.
 
 ## Screenshot
 
-<!-- Add a screenshot here: npm run dev → open http://localhost:5173 → capture full page -->
+![SaaS Admin Dashboard](./public/screenshot.png)
 
 ## Project Structure
 
